@@ -66,8 +66,8 @@ header::before{content:"";position:absolute;inset:0;pointer-events:none;backgrou
 
 /* Responsive layout */
 @media (max-width: 600px){
-  header{padding:17vw 12px 6px}
-  .hias{width:40vw}
+  header{padding:9vw 12px 6px}
+  .hias{width:33vw;min-width:0}
   .logos{max-width:calc(100vw - 24px);gap:5px;padding:3px 10px 3px 6px}
   .logos img{height:28px;width:28px;flex:none}
   .logos .t{font-size:9px;padding-left:6px}
