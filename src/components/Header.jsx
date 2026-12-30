@@ -16,6 +16,8 @@ export default function Header() {
       </div>
       <h1>
         <img src={aset('judul-syauqy.png')} alt={CONFIG.eventName} />
+        <img className="kilau atas" src={aset('kilau.png')} alt="" />
+        <img className="kilau bawah" src={aset('kilau.png')} alt="" />
       </h1>
       <div className="resmi">E-Certificate Resmi {CONFIG.eventTitle}</div>
       <p className="tema">{CONFIG.tema}</p>

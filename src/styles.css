@@ -15,7 +15,7 @@ header{text-align:center;padding:26px 16px 8px;position:relative}
 .logos .t{font-weight:600;font-size:12px;line-height:1.3;border-left:3px solid #a9bfd8;padding-left:9px}
 .logos .t span{display:block;font-weight:400;font-size:10px}
 h1{margin:22px auto 0;max-width:min(680px,66vw);position:relative}
-h1 img{width:100%;height:auto;display:block;filter:drop-shadow(0 8px 10px rgba(20,40,70,.3))}
+h1 img:not(.kilau){width:100%;height:auto;display:block;filter:drop-shadow(0 8px 10px rgba(20,40,70,.3))}
 .resmi{display:inline-block;margin-top:16px;padding:9px 26px;border-radius:99px;background:#fff;border:3px solid var(--navy);font-weight:700;font-size:15px}
 .tema{max-width:640px;margin:16px auto 0;font-size:15px;font-weight:600;line-height:1.6}
 .periode{display:inline-block;margin-top:14px;padding:7px 26px;border-radius:99px;border:2px solid #fff;background:linear-gradient(100deg,#c8901f,#f8dc7c 45%,#d19b22);font-size:14px;font-weight:500;box-shadow:0 6px 12px rgba(20,40,70,.22)}
@@ -56,6 +56,13 @@ footer small{display:block;margin-top:12px;opacity:.7;font-size:12px}
 
 .demo{display:inline-block;margin:6px 0;padding:4px 12px;border-radius:8px;background:var(--cream);font-size:12px;font-weight:600}
 .kubah{position:absolute;left:calc(50% - 50vw);bottom:-26px;width:min(200px,calc(50vw - 460px));pointer-events:none}
+
+.kilau{position:absolute;width:15%;height:auto;pointer-events:none;animation:kelip 2.8s ease-in-out infinite}
+.kilau.atas{right:-6.5%;top:-22%}
+.kilau.bawah{left:-6.5%;bottom:-18%;animation-delay:1.4s}
+@keyframes kelip{50%{opacity:.5;transform:scale(.75)}}
+@media (prefers-reduced-motion:reduce){.kilau{animation:none}}
+header::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 0 0,rgba(255,236,170,.75),transparent 34%),radial-gradient(circle at 100% 0,rgba(255,236,170,.75),transparent 34%)}
 
 /* Responsive layout */
 @media (max-width: 600px){
